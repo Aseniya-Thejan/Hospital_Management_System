@@ -1,8 +1,3 @@
-# HMSS
-
-> **Note:** I couldn’t open `HMSS.rar` inside this environment (missing RAR extractor). I’ve generated a clean, production‑ready `README.md` template below. If you re‑upload the project as a **.zip** (or upload the source folder), I’ll auto‑fill the sections (features, tech stack, folders, commands, EF migrations, endpoints) from your actual code.
-
----
 
 ## Overview
 
